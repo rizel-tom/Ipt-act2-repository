@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "director": {
+      "name": "Christopher Nolan",
+      "nationality": "British-American"
+    },
+    "genres": ["Sci-Fi", "Action"],
+    "releaseYear": 2010,
+    "available": true
+  },
+  {
+    "id": 2,
+    "title": "The Social Network",
+    "director": {
+      "name": "David Fincher",
+      "nationality": "American"
+    },
+    "genres": ["Biography", "Drama"],
+    "releaseYear": 2010,
+    "available": true
+  },
+  {
+    "id": 3,
+    "title": "Heneral Luna",
+    "director": {
+      "name": "Jerrold Tarog",
+      "nationality": "Filipino"
+    },
+    "genres": ["Historical Drama", "War"],
+    "releaseYear": 2015,
+    "available": false
+  },
+  {
+    "id": 4,
+    "title": "On the Job",
+    "director": {
+      "name": "Erik Matti",
+      "nationality": "Filipino"
+    },
+    "genres": ["Action", "Crime"],
+    "releaseYear": 2013,
+    "available": true
+  },
+  {
+    "id": 5,
+    "title": "Parasite",
+    "director": {
+      "name": "Bong Joon-ho",
+      "nationality": "South Korean"
+    },
+    "genres": ["Thriller", "Drama"],
+    "releaseYear": 2019,
+    "available": true
+  },
+  {
+    "id": 6,
+    "title": "Interstellar",
+    "director": {
+      "name": "Christopher Nolan",
+      "nationality": "British-American"
+    },
+    "genres": ["Sci-Fi", "Adventure"],
+    "releaseYear": 2014,
+    "available": false
+  },
+  {
+    "id": 7,
+    "title": "Spirited Away",
+    "director": {
+      "name": "Hayao Miyazaki",
+      "nationality": "Japanese"
+    },
+    "genres": ["Animation", "Fantasy"],
+    "releaseYear": 2001,
+    "available": true
+  },
+  {
+    "id": 8,
+    "title": "The Imitation Game",
+    "director": {
+      "name": "Morten Tyldum",
+      "nationality": "Norwegian"
+    },
+    "genres": ["Biography", "History"],
+    "releaseYear": 2014,
+    "available": true
+  }
+]
